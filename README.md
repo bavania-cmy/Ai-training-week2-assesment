@@ -1,4 +1,3 @@
-# Ai-training-week2-assesment
 • 3 Misclassified Tickets & Reasons:
 	1. "Profile picture won't update in settings" (Actual: Account -> Predicted: Technical): Words like "won't update" overlap strongly with bug/technical phrasing rather than account administration.
 	2. "SSO login with Okta is failing for my user" (Actual: Account -> Predicted: Technical): The word "failing" pushes the TF-IDF weights toward Technical errors instead of Account access.
